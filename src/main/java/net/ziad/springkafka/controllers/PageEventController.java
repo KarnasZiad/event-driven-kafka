@@ -1,6 +1,6 @@
-package net.youssfi.springkafka.controllers;
+package net.ziad.springkafka.controllers;
 
-import net.youssfi.springkafka.events.PageEvent;
+import net.ziad.springkafka.events.PageEvent;
 import org.apache.kafka.streams.KeyValue;
 import org.apache.kafka.streams.kstream.Windowed;
 import org.apache.kafka.streams.state.KeyValueIterator;

@@ -1,4 +1,4 @@
-package net.youssfi.springkafka.events;
+package net.ziad.springkafka.events;
 
 import java.util.Date;
 

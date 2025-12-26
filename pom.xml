@@ -8,11 +8,11 @@
         <version>3.4.2</version>
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
-    <groupId>net.youssfi</groupId>
-    <artifactId>spring-kafka</artifactId>
+    <groupId>net.ziad</groupId>
+    <artifactId>ziad-kafka-streams</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>spring-kafka</name>
-    <description>spring-kafka</description>
+    <name>ziad-kafka-streams</name>
+    <description>Event-driven Kafka Streams demo (customized)</description>
     <url/>
     <licenses>
         <license/>

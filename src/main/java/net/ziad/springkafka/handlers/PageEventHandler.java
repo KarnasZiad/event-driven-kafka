@@ -1,7 +1,6 @@
-package net.youssfi.springkafka.hanndlers;
+package net.ziad.springkafka.handlers;
 
-import net.youssfi.springkafka.events.PageEvent;
-import org.apache.kafka.common.metrics.stats.Avg;
+import net.ziad.springkafka.events.PageEvent;
 import org.apache.kafka.common.serialization.Serdes;
 import org.apache.kafka.streams.KeyValue;
 import org.apache.kafka.streams.kstream.Grouped;

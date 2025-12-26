@@ -1,13 +1,13 @@
-package net.youssfi.springkafka;
+package net.ziad.springkafka;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class SpringKafkaApplication {
+public class ZiadKafkaStreamsApplication {
 
     public static void main(String[] args) {
-        SpringApplication.run(SpringKafkaApplication.class, args);
+        SpringApplication.run(ZiadKafkaStreamsApplication.class, args);
     }
 
 }
